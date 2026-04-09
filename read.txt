@@ -1,0 +1,1 @@
+The .py will look for a soundfont in the directory C:\VLC\soundfont.sf2
